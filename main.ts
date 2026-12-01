@@ -19,7 +19,7 @@ const I = process.env.MAKEFUN_INPUT_DIR ?? '/input';
 const O = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 
 /** Search nodes each cube may spend on shortening its answer: ten cubes share one wall (see README). */
-const NODES_PER_CUBE = Number(process.env.MAKEFUN_NODES_PER_CUBE ?? 15_000_000);
+const NODES_PER_CUBE = Number(process.env.MAKEFUN_NODES_PER_CUBE ?? (process.argv[2] ? Number(process.argv[2]) : 25_000_000));
 
 initTables();
 
